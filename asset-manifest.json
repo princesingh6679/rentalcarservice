@@ -1,0 +1,42 @@
+{
+  "files": {
+    "main.css": "/static/css/main.84bef48e.css",
+    "main.js": "/static/js/main.e107d519.js",
+    "static/media/bolg4.jpg": "/static/media/bolg4.6a841192f47759b26612.jpg",
+    "static/media/remixicon.svg?t=1718271040674": "/static/media/remixicon.f38690bdde29bddbc211.svg",
+    "static/media/blog.jpg": "/static/media/blog.1b97328547d392eb31ef.jpg",
+    "static/media/blog5.jpg": "/static/media/blog5.0ff0c591596adbe591ba.jpg",
+    "static/media/remixicon.eot?t=1718271040674": "/static/media/remixicon.d87042cf9a3f67d1cab2.eot",
+    "static/media/remixicon.ttf?t=1718271040674": "/static/media/remixicon.88da6179288d7835c2f0.ttf",
+    "static/media/ava-1.jpg": "/static/media/ava-1.c185d7723fe40ec46830.jpg",
+    "static/media/ava-3.jpg": "/static/media/ava-3.1442075049ece43143f2.jpg",
+    "static/media/ava-2.jpg": "/static/media/ava-2.11e918c656d0c7851624.jpg",
+    "static/media/ava-4.jpg": "/static/media/ava-4.5f15524f7b3f80a834df.jpg",
+    "static/media/remixicon.woff?t=1718271040674": "/static/media/remixicon.1bdc36c90398c9d667d1.woff",
+    "static/media/luxury.png": "/static/media/luxury.fbce63200702ec2ab3d6.png",
+    "static/media/mercides.png": "/static/media/mercides.9bd1dc227e322871dc37.png",
+    "static/media/remixicon.woff2?t=1718271040674": "/static/media/remixicon.8aece9ab0de67b79cfda.woff2",
+    "static/media/bmw-offer.png": "/static/media/bmw-offer.ecfb9ac1bf7b5ef615a6.png",
+    "static/media/10001.jpg": "/static/media/10001.7c1cfb5129f8c340819f.jpg",
+    "static/media/10002.jpg": "/static/media/10002.bd67956b69206b9a9461.jpg",
+    "static/media/slider-3.jpg": "/static/media/slider-3.ed96ff21726e81c10f40.jpg",
+    "static/media/10024.jpg": "/static/media/10024.08a2e8b22a19fd670e07.jpg",
+    "static/media/10003.png": "/static/media/10003.bf560f026b15fb8302c5.png",
+    "static/media/nissan-offer.png": "/static/media/nissan-offer.6eddc86310b7cac538ae.png",
+    "static/media/offer-toyota.png": "/static/media/offer-toyota.4b2435e447a7832d9f4a.png",
+    "static/media/10009.png": "/static/media/10009.7999334604879a2f03f7.png",
+    "static/media/mercedes-offer.png": "/static/media/mercedes-offer.d177a4fe9e2002ddb24d.png",
+    "static/media/drive.jpg": "/static/media/drive.b72e6f2d1ccdbd6550a9.jpg",
+    "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/index.html",
+    "main.84bef48e.css.map": "/static/css/main.84bef48e.css.map",
+    "main.e107d519.js.map": "/static/js/main.e107d519.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.84bef48e.css",
+    "static/js/main.e107d519.js"
+  ]
+}
